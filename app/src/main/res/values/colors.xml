@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="jeden">#9BC995</color>
+    <color name="dwa">#98B9AB</color>
+    <color name="trzy">#5171A5</color>
+    <color name="cztery">#3f3047</color>
+</resources>

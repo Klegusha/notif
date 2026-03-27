@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Nowy" parent="Theme.Material3.DynamicColors.Light">
+
+        <item name="android:background">@color/dwa</item>
+        <item name="android:textColor">@color/cztery</item>
+
+    </style>
+
+    <style name="przycisk">
+
+        <item name="android:background">@color/trzy</item>
+        <item name="android:textColor">@color/dwa</item>
+
+    </style>
+
+</resources>
